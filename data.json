@@ -1,0 +1,14 @@
+{
+  "games": [
+    { "id": "roblox_growagarden", "name": "Roblox - Grow a Garden", "subtitle": "Game Roblox berkebun seru", "icon": "🌱", "minPrice": "Rp5.000" },
+    { "id": "mlbb", "name": "Mobile Legends", "subtitle": "Top up diamond MLBB", "icon": "⚔️", "minPrice": "Rp3.000" },
+    { "id": "ff", "name": "Free Fire", "subtitle": "Top up diamond FF", "icon": "🔥", "minPrice": "Rp4.000" },
+    { "id": "pubg", "name": "PUBG Mobile", "subtitle": "Top up UC PUBG Mobile", "icon": "🎯", "minPrice": "Rp7.000" },
+    { "id": "efootball", "name": "eFootball 2024", "subtitle": "Top up eFootball Coin", "icon": "⚽", "minPrice": "Rp6.000" },
+    { "id": "fcmobile", "name": "FC Mobile", "subtitle": "Top up poin FC Mobile", "icon": "🏆", "minPrice": "Rp5.500" },
+    { "id": "hok", "name": "Honor of Kings", "subtitle": "Top up Honor of Kings", "icon": "👑", "minPrice": "Rp5.000" },
+    { "id": "genshin", "name": "Genshin Impact", "subtitle": "Top up Genesis Crystal", "icon": "✨", "minPrice": "Rp15.000" },
+    { "id": "valorant", "name": "Valorant", "subtitle": "Top up Valorant Points", "icon": "🎮", "minPrice": "Rp10.000" },
+    { "id": "codm", "name": "Call of Duty Mobile", "subtitle": "Top up COD Points", "icon": "🔫", "minPrice": "Rp8.000" }
+  ]
+}
